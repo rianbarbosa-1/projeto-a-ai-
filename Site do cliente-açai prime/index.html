@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-br">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../Site do cliente-açai prime/css/style.css">
+    <title>Açaí Prime</title>
+  </head>
+
+  <body>
+    
+    <header>
+        <nav class="navbar">
+    <div class="logo">Açai prime</div>
+    
+    <!-- Botão para Mobile -->
+    <button class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+
+    <!-- Links do Menu -->
+    <ul class="nav-list" id="nav-list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Serviços</a></li>
+        <li><a href="#">Contato</a></li>
+    </ul>
+</nav>
+    </header>
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.getElementById('nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    // Alterna a classe 'active' para mostrar/esconder o menu
+    navList.classList.toggle('active');
+    
+    // Opcional: Animação simples no botão hambúrguer
+    mobileMenu.classList.toggle('is-active');
+});
+    </script>
+
+<!-- Teste -->
+
+
+    <!--TOPO DO SITE (futuro <header>)-->
+    <header class="cabecalho" id="cabecalho">
+      <h1>Açai Prime</h1>
+      <p>Qualidade que você sente no primeiro sabor.</p>
+    </header>
+
+    <!--APRESENTAÇÃO (futuro <section>)-->
+    <div class="apresentação">
+      <h2>Quem Somos</h2>
+      <p>
+        Na nossa loja, o açaí é mais que uma sobremesa — é uma experiência
+        deliciosa e refrescante! Trabalhamos com açaí de alta qualidade, cremoso
+        e sempre bem gelado, perfeito para qualquer hora do dia. Oferecemos
+        diversos tamanhos e uma grande variedade de acompanhamentos, como frutas
+        frescas, granola, leite condensado, paçoca e muito mais. Venha montar o
+        seu açaí do jeitinho que você gosta e sentir o verdadeiro sabor da
+        energia e do frescor!
+      </p>
+    </div>
+    <!--PRODUTOS OU SERVIÇOS (futuro <section>)-->
+    <div class="produtos">
+      <h2>Produtos / Serviços</h2>
+      <p>
+        Produtos: Açaí tradicional (300ml, 500ml, 700ml e 1L) Açaí zero açúcar
+        16,90, Açaí com banana 18,00, Açaí com morango 18,50, Açaí com creme de
+        ninho 20,00, Açaí com creme de amendoim 19,50 e Copo kids 15,50
+      </p>
+
+      <p></p>
+
+      <p>
+        Acompanhamentos: Granola, Leite condensado, Leite em pó, Paçoca,
+        Confetes, Calda de chocolate , Calda de morango, Banana, Morango e Kiwi
+      </p>
+
+      <p></p>
+
+      <p>
+        Cremes e adicionais: Creme de ninho +3,50, Creme de cupuaçu +3,00, Creme
+        de maracujá +3,00 e Sorvete 3,00
+      </p>
+
+      <p></p>
+
+      <p>
+        Serviços: Montagem personalizada do açaí, Delivery, Retirada no local,
+        Combos promocionais, Programa de fidelidade, Encomendas para eventos e
+        Cartão presente
+      </p>
+
+      <p></p>
+    </div>
+
+    <!--HORÁRIO (futuro <section>)-->
+    <div class="horario">
+      <h2>Horário de Funcionamento</h2>
+      <p>Segunda á sábado - 8h ás 19h</p>
+    </div>
+    <!--CONTATO (futuro <footer>)-->
+    <div class="contato">
+      <h2>Contato</h2>
+      <p>
+        Rua das Palmeiras, 247 – Loja 03 Bairro Jardim Tropical São Paulo – SP
+      </p>
+      <p>Numero de telefone: 11 97252-2154</p>
+    </div>
+
+    </div>
+  </body>
+</html>
